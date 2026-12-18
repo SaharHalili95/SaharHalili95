@@ -51,7 +51,7 @@ AI math tutor for the Israeli Bagrut exam (3/4/5 units): RAG over past exams wit
 `Next.js` `TypeScript` `Claude API` `Pinecone` `KaTeX`
 
 ### 🐧 [Linux Master](https://github.com/SaharHalili95/linux-master) · [Website](https://saharhalili95.github.io/linux-master/)
-Linux command trainer in English and Hebrew, based on OverTheWire Bandit: eight levels, spaced repetition, and 12 Bandit-style missions in a simulated terminal that checks typed commands by their output. Installable and offline. CI runs about 380 Playwright tests, axe, Lighthouse and a simulator-vs-Ubuntu differential test.
+Linux certification course in English and Hebrew that runs in the browser: 97 units, 6 mock exams and about 3,200 exercises for LPIC-1, RHCSA, LFCS, Linux Essentials, SUSE SCA and CompTIA Linux+, with RHCE in Ansible being built. Typed commands are checked by running them in a shell simulator written from scratch and tested against Ubuntu, and an adaptive coach builds review stages from each learner's mistakes. Installable and offline. CI runs about 1,000 Playwright tests on 4 devices, axe, Lighthouse and a simulator-vs-Ubuntu differential test.
 `JavaScript` `PWA` `Linux` `Bash` `Playwright` `Docker` `GitHub Actions`
 
 ### 🛒 [NitaiBot](https://github.com/SaharHalili95/nitai-bot)
